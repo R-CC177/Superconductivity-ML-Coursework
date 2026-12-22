@@ -1,0 +1,4 @@
+model,CV_RMSE_mean_K,CV_RMSE_sd_K,best_params,search_seconds
+Ridge,17.532306070502845,0.27966708138958224,"{""model__alpha"": 0.1}",0.5605733999982476
+Random forest,9.794688659525013,0.2707672545046864,"{""max_depth"": null, ""min_samples_leaf"": 1}",27.302412100005313
+Histogram GBDT,9.954557418340498,0.2741031034362339,"{""l2_regularization"": 1.0, ""max_leaf_nodes"": 63}",22.446548399995663

@@ -1,0 +1,4 @@
+model,negative_predictions,max_absolute_error_K,worst_measured_K,worst_predicted_K,worst_row_index
+Ridge,441,180.05007576729193,185.0,4.94992423270806,20573
+Random forest,0,168.78407968816876,185.0,16.215920311831244,20573
+Histogram GBDT,28,176.14503128877993,185.0,8.854968711220073,20573

@@ -1,0 +1,30 @@
+{
+  "n_total": 21263,
+  "n_features": 81,
+  "split": "GroupShuffleSplit, test_size=0.2 of connected groups",
+  "n_train": 17171,
+  "n_test": 4092,
+  "test_row_fraction": 0.19244697361614072,
+  "raw_material_labels": 15542,
+  "groups_total": 15170,
+  "groups_train": 12136,
+  "groups_test": 3034,
+  "material_overlap": 0,
+  "exact_feature_hash_overlap": 0,
+  "group_overlap": 0,
+  "cv": "GroupKFold, 3 folds, on training only",
+  "seed": 2026,
+  "selection_metric": "mean CV RMSE",
+  "selected_by_cv": "Random forest",
+  "learning_curve_note": "Training-only grouped folds; selected hyperparameters fixed. Same CV data also used to select hyperparameters; curves are descriptive, not an independent test.",
+  "target": "critical_temp (K)",
+  "palette": {
+    "teal": "#497987",
+    "navy": "#184D77",
+    "sand": "#E1BD89",
+    "orange": "#D48448",
+    "sage": "#858D7E",
+    "red": "#BE4A36"
+  },
+  "all_source_records_retained": true
+}

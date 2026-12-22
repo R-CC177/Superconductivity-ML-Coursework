@@ -1,0 +1,18 @@
+{
+  "sample_count": 21263,
+  "input_features": 81,
+  "missing_features": 0,
+  "repeated_X_rows": 6093,
+  "retained_components": 17,
+  "retained_variance": 0.9552859219715494,
+  "first_two_variance": 0.4941400704346568,
+  "selected_k": 2,
+  "selection_rule": "maximum silhouette over K=2..10 on fixed sampled points in PCA space",
+  "silhouette_n": 3000,
+  "seed": 2026,
+  "cluster_counts": {
+    "1": 8782,
+    "2": 12481
+  },
+  "note": "All source rows retained; target excluded; silhouette evaluated using a fixed subset; CH and DB evaluated on all rows."
+}

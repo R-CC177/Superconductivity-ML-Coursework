@@ -1,0 +1,5 @@
+representation,dimensions,k,evaluation_space,silhouette_sample,calinski_harabasz,davies_bouldin
+Standardized original,81,2,Own feature space,0.3455141877857382,9936.174442755842,1.3590550386715667
+Standardized original,81,2,Common standardized 81D,0.3455141877857382,9936.174442755842,1.3590550386715667
+PCA (95% variance),17,2,Own feature space,0.35828915890448737,10630.503027440895,1.3096950844331279
+PCA (95% variance),17,2,Common standardized 81D,0.3455141877857382,9936.170132010906,1.3590969023296744
