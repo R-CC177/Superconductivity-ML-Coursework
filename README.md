@@ -50,7 +50,7 @@ python redraw_publication_figures.py
 ├── requirements.txt              Python 依赖版本
 ├── unsupervised_results/         非监督实验结果
 ├── supervised_results/           监督实验结果
-└── publication_figures/          17 张独立论文图（PNG、SVG）
+└── publication_figures/          17 张独立论文图（附 SVG；运行生成 PNG、SVG）
 ```
 
 ## 实验方法
@@ -63,7 +63,7 @@ python redraw_publication_figures.py
 
 ## 主要输出
 
-仓库保留主要实验指标汇总表，完整逐样本结果与论文图由一键运行脚本生成。
+仓库保留主要实验指标汇总表和 17 张独立 SVG 论文图；完整逐样本结果与 PNG、SVG 论文图可由一键运行脚本生成。
 
 | 文件 | 内容 |
 | --- | --- |
